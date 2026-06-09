@@ -1,0 +1,8 @@
+Test Case#4
+The warehouse automation rollout is blocked due to hardware shortages.
+
+Karan will contact the supplier today.
+
+If the shipment is delayed, deliveries in North India will be affected.
+
+The operations head marked this as Critical priority.

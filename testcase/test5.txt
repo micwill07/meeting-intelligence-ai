@@ -1,0 +1,12 @@
+Test Case#5
+The CRM migration is complete.
+
+The payment gateway integration is still blocked because the vendor has not shared production credentials.
+
+Rahul will follow up tomorrow.
+
+Megha approved the CRM deployment.
+
+The payment issue has been escalated to senior management.
+
+If unresolved this week, customer onboarding will be delayed.
